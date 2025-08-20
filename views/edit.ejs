@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>edit username</title>
+</head>
+<body>
+    you are about to dit this user: <%= user.email %>
+    <form method="post" action="/user/<%=user.id%>?_method=PATCH">
+        <textarea name="username" id=""> 
+            <%= user.username %>
+        </textarea>
+        <input name="password" type="password">
+        <button>submit</button>
+    </form>
+</body>
+</html>
